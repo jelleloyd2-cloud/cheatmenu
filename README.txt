@@ -15,3 +15,4 @@ Gebruik:
 Let op:
   - Xray werkt NIET met Sodium/Iris (die vervangen de vanilla-renderer). Gebruik vanilla.
   - Alleen voor singleplayer. Op servers kan het tot een ban leiden.
+Build opnieuw testen.
