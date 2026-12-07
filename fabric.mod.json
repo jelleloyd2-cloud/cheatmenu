@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "cheatmenu",
+  "version": "${version}",
+  "name": "Cheat Menu",
+  "description": "Singleplayer cheat menu: Xray, Freecam, Fullbright, Fly, Speed, Sprint.",
+  "environment": "client",
+  "entrypoints": { "client": ["nl.cheatmenu.CheatClient"] },
+  "mixins": ["cheatmenu.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
